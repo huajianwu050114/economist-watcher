@@ -121,6 +121,17 @@
       "notified_telegram": false,
       "pdf_status": "unconfigured",
       "title": "The Economist Asia Edition – 5 December 2026"
+    },
+    "2026-12-12:asia": {
+      "date": "2026-12-12",
+      "edition": "asia",
+      "first_seen_at": "2026-12-23T07:46:51+00:00",
+      "initial_baseline": false,
+      "link": "https://magazinelib.com/all/the-economist-asia-edition-12-december-2026/",
+      "notified_github_issue": 8,
+      "notified_telegram": false,
+      "pdf_status": "unconfigured",
+      "title": "The Economist Asia Edition – 12 December 2026"
     }
   }
 }
